@@ -1,0 +1,36 @@
+{
+  "name": "word-detective",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "lucide-react": "^0.460.0",
+    "mongoose": "^9.13.6",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "nodemon": "^3.1.14",
+    "vite": "^8.4.6"
+  },
+  "description": "React + Vite word-guessing game. No backend, database or paid API (scores are kept in browser localStorage).",
+  "main": "vite.config.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "overrides": {
+    "nodemon": {
+      "minimatch": "^11.0.23"
+    }
+  }
+}
