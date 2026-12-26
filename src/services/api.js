@@ -1,5 +1,5 @@
 
-const API_BASE_URL = 'https://word-detective-backend-72de.onrender.com/api';
+const API_BASE_URL = 'https://word-detective-backend-d4cj.onrender.com/api';
 
 // Common API request handler
 async function apiRequest(endpoint, options = {}) {
